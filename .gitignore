@@ -1,0 +1,53 @@
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / React
+node_modules/
+frontend/dist/
+frontend/build/
+.npm
+*.tsbuildinfo
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Large dataset files (keep folder structure with .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/ctu13/.gitkeep
+!data/raw/cicids2017/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Saved Models (keep folder with .gitkeep)
+saved_models/*
+!saved_models/.gitkeep
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
