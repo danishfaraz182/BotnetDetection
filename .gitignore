@@ -1,10 +1,15 @@
-# Virtual environment
+
+# ==============================
+# Python Virtual Environments
+# ==============================
 .venv/
-env/
 venv/
+env/
 ENV/
 
-# Python cache
+# ==============================
+# Python Cache
+# ==============================
 __pycache__/
 *.py[cod]
 *$py.class
@@ -13,14 +18,18 @@ __pycache__/
 .coverage
 htmlcov/
 
+# ==============================
 # Node / React
+# ==============================
 node_modules/
 frontend/dist/
 frontend/build/
 .npm
 *.tsbuildinfo
 
-# IDE & OS
+# ==============================
+# IDE & Operating System
+# ==============================
 .idea/
 .vscode/
 *.swp
@@ -28,26 +37,38 @@ frontend/build/
 .DS_Store
 Thumbs.db
 
+# ==============================
 # Database
+# ==============================
 *.db
 *.sqlite
 *.sqlite3
 
-# Large dataset files (keep folder structure with .gitkeep)
+# ==============================
+# Large Dataset Files
+# ==============================
 data/raw/*
 !data/raw/.gitkeep
 !data/raw/ctu13/.gitkeep
 !data/raw/cicids2017/.gitkeep
+
 data/processed/*
 !data/processed/.gitkeep
 
-# Saved Models (keep folder with .gitkeep)
+# ==============================
+# Saved Models
+# ==============================
 saved_models/*
 !saved_models/.gitkeep
 
-# Environment variables
+# ==============================
+# Environment Variables & Secrets
+# ==============================
 .env
-.env.local
+.env.*
+!.env.example
 
+# ==============================
 # Logs
+# ==============================
 *.log

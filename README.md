@@ -1,8 +1,8 @@
+
 # Intelligent Botnet Traffic Detection and Classification Using Lightweight, Explainable and Uncertainty-Aware Machine Learning
 
 An MCA-level cybersecurity research and engineering project implementing a network-flow-based botnet intrusion detection system. The system incorporates **calibrated uncertainty quantification**, **SHapley Additive exPlanations (SHAP)**, **Isolation Forest anomaly detection**, a **FastAPI backend**, an **SQLite database**, and a **React Security Operations Center (SOC) dashboard**.
 
----
 
 ## 1. Project Overview & Research Objectives
 
@@ -156,3 +156,5 @@ Execute the automated Pytest test suite:
 pytest backend/tests/test_api.py -v
 ```
 All 6 tests verify API health, dashboard aggregation, dataset statistics, model listing, single flow prediction with SHAP, and evaluation endpoints.
+=======
+# BotnetDetection
